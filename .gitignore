@@ -1,5 +1,4 @@
 # Прячем ПАПКИ целиком (со всем содержимым)
-ignore/
 archive/
 game/
 jupyter pack/
@@ -19,3 +18,4 @@ dict.py
 script.py
 timer.py
 vector.py
+.gitignore
