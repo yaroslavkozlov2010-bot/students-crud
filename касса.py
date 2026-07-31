@@ -1,8 +1,9 @@
 from datetime import datetime
 import os
 
+
 # Сохраняем заказ в файл
-def writeFile_save_order(menu, shawarmas, price):
+def save_order(menu, shawarmas, price):
     with open('orders.txt', 'a', encoding='utf-8') as file:
         file.write(f'--- Заказ ---\n')
         for item in shawarmas:
@@ -12,6 +13,14 @@ def writeFile_save_order(menu, shawarmas, price):
         file.write('-' * 50 + '\n')  # Пустая строка между заказами
 
     print(f"Файл был сохранен по этому пути: {os.path.abspath('orders.txt')}")
+
+"""
+Функция должна сохранять заказы в текстовый файл orders.txt
+
+The function to save orders to text file orders.txt
+
+"""
+
 
 # ОСНОВА
 menu = {
@@ -63,6 +72,6 @@ for item in shawarmas:
     print(f'- {item} {menu[item]} руб.')
 print(f'Итого: {price} руб.')
 
-writeFile_save_order(menu, shawarmas, price)
+save_order(menu, shawarmas, price)
 
 input()
