@@ -73,7 +73,9 @@ while True:
         
         print(f'Ответ: {pretty_answers}')
 
-        sleep(10)
+        save_solution(eq, pretty_answers)
+
+        input('Нажми Enter, чтобы выйти...')        
         break
 
     except ValueError:
@@ -82,7 +84,5 @@ while True:
     except Exception as e:
         log_error(e)
         print(f'Неизвестная ошибка {e}')
-
-save_solution(eq, pretty_answers)
 
 show_history()
