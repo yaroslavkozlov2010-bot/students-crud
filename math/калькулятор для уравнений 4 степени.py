@@ -2,13 +2,16 @@ from sympy import *
 from datetime import datetime
 from time import sleep
 
+
 def log_error(e):
+    """Логирует ошибки"""
     with open('error.txt', 'a', encoding='utf-8') as file:
         file.write(f'Ошибка: {e}\n')
         file.write(f'Время: {datetime.now().strftime("%Y-%m-%d %H:%M:%S")}\n')
         file.write('-' * 50 + '\n')
 
 def save_solution(eq, pretty_answers):
+    """Сохраняет решения в текстовый файл answers.txt"""
     with open('answers.txt', 'a', encoding='utf-8') as file:
         file.write('=' * 50 + '\n')
         file.write(f'Уравнение: {eq}\n')
@@ -18,12 +21,14 @@ def save_solution(eq, pretty_answers):
         file.write('\n')
 
 def show_history():
+    """Показывает историю сохраненных решений"""
     try:
         with open('answers.txt', 'r', encoding='utf-8') as file:
             content= file.read()
         print(content)
     except FileNotFoundError:
         print('Файл не создан. Повторите после решения')
+
 
 # ОСНОВА
 x = symbols('x')

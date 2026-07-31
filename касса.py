@@ -4,6 +4,12 @@ import os
 
 # Сохраняем заказ в файл
 def save_order(menu, shawarmas, price):
+    """
+    Функция должна сохранять заказы в текстовый файл orders.txt
+
+    The function have to save orders to text file orders.txt
+
+    """
     with open('orders.txt', 'a', encoding='utf-8') as file:
         file.write(f'--- Заказ ---\n')
         for item in shawarmas:
@@ -13,13 +19,6 @@ def save_order(menu, shawarmas, price):
         file.write('-' * 50 + '\n')  # Пустая строка между заказами
 
     print(f"Файл был сохранен по этому пути: {os.path.abspath('orders.txt')}")
-
-"""
-Функция должна сохранять заказы в текстовый файл orders.txt
-
-The function to save orders to text file orders.txt
-
-"""
 
 
 # ОСНОВА
