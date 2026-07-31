@@ -1,4 +1,4 @@
-from sympy import *
+from sympy import symbols, Eq, solve
 from datetime import datetime
 from time import sleep
 
@@ -10,6 +10,7 @@ def log_error(e):
         file.write(f'Время: {datetime.now().strftime("%Y-%m-%d %H:%M:%S")}\n')
         file.write('-' * 50 + '\n')
 
+
 def save_solution(eq, pretty_answers):
     """Сохраняет решения в текстовый файл answers.txt"""
     with open('answers.txt', 'a', encoding='utf-8') as file:
@@ -19,6 +20,7 @@ def save_solution(eq, pretty_answers):
         file.write(f'Время: {datetime.now().strftime("%Y-%m-%d %H:%M")}\n')
         file.write('=' * 50 + '\n')
         file.write('\n')
+
 
 def show_history():
     """Показывает историю сохраненных решений"""
