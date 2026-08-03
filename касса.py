@@ -17,8 +17,6 @@ def save_order(menu, shawarmas, price):
         file.write(f'Время: {datetime.now().strftime("%Y-%m-%d %H:%M")}\n')
         file.write('-' * 50 + '\n')  # Пустая строка между заказами
 
-    
-
 
 # ОСНОВА
 menu = {
