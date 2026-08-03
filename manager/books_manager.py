@@ -33,7 +33,7 @@ def show_all_books():
     
     print('\nВсе книги:')
     for book in books:
-        print(f'{books[0]}. {books[1]} - {books[2]} ({books[3]})')
+        print(f'{book[0]}. {book[1]} - {book[2]} ({book[3]})')
 
 
 def find_books_by_author(author):
@@ -51,7 +51,7 @@ def find_books_by_author(author):
 
     print(f"\n Книги автора '{author}':")
     for book in books:
-        print(f'{books[0]}. {books[1]} ({books[3]})')
+        print(f'{book[0]}. {book[1]} ({book[3]})')
 
 def delete_book(book_id):
     conn = sqlite3.connect('books.db')
@@ -62,7 +62,7 @@ def delete_book(book_id):
     if cursor.rowcount == 0:
         print(f'Книга с ID {book_id} не найдена.')
     else:
-        print(f'Книга с ID {book_id} найдена.')
+        print(f'Книга с ID {book_id} удалена.')
 
     conn.commit()
     conn.close()
@@ -83,7 +83,7 @@ def main():
             case '1':
                 title = input('Название: ')
                 author = input('Автор: ')
-                year = input('Год: ')
+                year = int(input('Год: '))
                 add_book(title, author, year)
             case '2':
                 show_all_books()
@@ -107,7 +107,7 @@ CREATE TABLE IF NOT EXISTS books (
     id INTEGER PRIMARY KEY AUTOINCREMENT,
     title TEXT NOT NULL,
     author TEXT NOT NULL,
-    year INTEGER,
+    year INTEGER
 )
 ''')
 
