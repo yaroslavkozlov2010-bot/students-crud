@@ -1,13 +1,18 @@
-try:
-    # Поиск расстояния вектора
-    numbers = input('Введи 4 числа через пробел: ').split() 
+while True:
+    try:
+        # Поиск расстояния вектора
+        numbers = input('Введи 4 числа через пробел (x1, y1, x2, y2): ').split() 
 
-    coordinates = list(map(float, numbers))
+        if len(numbers) != 4:
+            print(f'Нужно ввести 4 числа, а не {len(numbers)}')
+            continue
 
-    x1, y1, x2, y2 = coordinates
+        coordinates = list(map(float, numbers))
 
-except ValueError:
-    print('Нужно ввести числа. либо целые, либо десятичные дроби')
+        x1, y1, x2, y2 = coordinates
+        break
+    except ValueError:
+        print('Нужно ввести числа. либо целые, либо десятичные дроби')
 
 print('Координаты:', ((x2 - x1)**2 + (y2 - y1)**2)**(1/2))
 
