@@ -13,62 +13,65 @@ if find == '1':
     # Поиск модулей вектора в разных пространствах
     dimension = input('В каком пространстве будешь искать модуль вектора? (2D/3D/4D): ').lower()
 
-    if dimension == '2d':
-        print('Поиск модуля вектора в 2D пространстве')
+    match dimension:
+        case '2d':
+            print('Поиск модуля вектора в 2D пространстве')
 
-        x = int(input('Введи первое число: '))
-        y = int(input('Введи второе число: '))
+            x = int(input('Введи первое число: '))
+            y = int(input('Введи второе число: '))
 
-        dimension_2d = module_2d(x, y)
-        print(dimension_2d)
+            dimension_2d = module_2d(x, y)
+            print(dimension_2d)
 
-    elif dimension == '3d':
-        print('Поиск модуля вектора в 3D пространстве')
+        case '3d':
+            print('Поиск модуля вектора в 3D пространстве')
 
-        x = int(input('Введи первое число: '))
-        y = int(input('Введи второе число: '))
-        z = int(input('Введи третье число: '))
+            x = int(input('Введи первое число: '))
+            y = int(input('Введи второе число: '))
+            z = int(input('Введи третье число: '))
 
-        dimension_3d = module_3d(x, y, z)
-        print(dimension_3d)
-        
-    elif dimension == '4d':
-        print('Поиск модуля вектора в 4D пространстве')
+            dimension_3d = module_3d(x, y, z)
+            print(dimension_3d)
+            
+        case '4d':
+            print('Поиск модуля вектора в 4D пространстве')
 
-        x = int(input('Введи первое число: '))
-        y = int(input('Введи второе число: '))
-        z = int(input('Введи третье число: '))
-        w = int(input('Введи четвертое число: '))
+            x = int(input('Введи первое число: '))
+            y = int(input('Введи второе число: '))
+            z = int(input('Введи третье число: '))
+            w = int(input('Введи четвертое число: '))
 
-        dimension_4d = module_4d(x, y, z, w)
-        print(dimension_4d)
+            dimension_4d = module_4d(x, y, z, w)
+            print(dimension_4d)
 
 elif find == '2':
     # Нахождение площади и объема в разных пространствах
     area = input('В каком пространстве будешь искать? (2D/3D/4D): ').lower()
 
-    if area == '2d':
+    match area:
 
-        a = int(input('Введи первое число: '))
-        b = int(input('Введи второе число: '))
+        case '2d':
 
-        print(a * b)
+            a = int(input('Введи первое число: '))
+            b = int(input('Введи второе число: '))
 
-    elif area == '3d':
+            print(a * b)
 
-        a = int(input('Введи первое число: '))
-        b = int(input('Введи второе число: '))
-        c = int(input('Введи третье число: '))
+        case '3d':
 
-        print(a * b * c)
+            a = int(input('Введи первое число: '))
+            b = int(input('Введи второе число: '))
+            c = int(input('Введи третье число: '))
 
-    elif area == '4d':
+            print(a * b * c)
 
-        a = int(input('Введи первое число: '))
-        b = int(input('Введи второе число: '))
-        c = int(input('Введи третье число: '))
-        d = int(input('Введи четвертое число: '))
+        case '4d':
 
-        print(a * b * c * d)
+            a = int(input('Введи первое число: '))
+            b = int(input('Введи второе число: '))
+            c = int(input('Введи третье число: '))
+            d = int(input('Введи четвертое число: '))
+
+            print(a * b * c * d)
 
 end = input()
