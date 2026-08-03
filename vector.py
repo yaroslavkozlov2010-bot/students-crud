@@ -49,7 +49,6 @@ elif find == '2':
     area = input('В каком пространстве будешь искать? (2D/3D/4D): ').lower()
 
     match area:
-
         case '2d':
 
             a = int(input('Введи первое число: '))
