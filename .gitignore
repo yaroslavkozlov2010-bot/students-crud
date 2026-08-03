@@ -1,5 +1,6 @@
 # Прячем ПАПКИ целиком (со всем содержимым)
 archive/
+flask_kassa/
 game/
 jupyter pack/
 math/
