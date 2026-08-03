@@ -1,11 +1,13 @@
+import sys
+
 while True:
     try:
         # Поиск расстояния вектора
         numbers = input('Введи 4 числа через пробел (x1, y1, x2, y2): ').split()
 
         if not numbers:
-            if input('Вы ничего не ввели. выключить программу? (да/нет)\n').lower() == 'да':
-                break
+            if input('Вы ничего не ввели. Выключить программу? (да/нет)\n').lower() == 'да':
+                sys.exit()
             continue
             
         if len(numbers) != 4:
