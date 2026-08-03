@@ -1,6 +1,5 @@
 from sympy import symbols, Eq, solve
 from datetime import datetime
-from time import sleep
 
 
 def log_error(e):
