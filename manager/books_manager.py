@@ -103,10 +103,10 @@ def main():
 
 # Создание таблицы
 cursor.execute('''
-CREATE TABKE IF NOT EXISTS books (
+CREATE TABLE IF NOT EXISTS books (
     id INTEGER PRIMARY KEY AUTOINCREMENT,
     title TEXT NOT NULL,
-    author TEXT NOT NUUL,
+    author TEXT NOT NULL,
     year INTEGER,
 )
 ''')
