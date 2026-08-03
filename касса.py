@@ -17,7 +17,7 @@ def save_order(menu, shawarmas, price):
         file.write(f'Время: {datetime.now().strftime("%Y-%m-%d %H:%M")}\n')
         file.write('-' * 50 + '\n')  # Пустая строка между заказами
 
-    print(f"Файл был сохранен по этому пути: {os.path.abspath('orders.txt')}")
+    
 
 
 # ОСНОВА
@@ -72,5 +72,6 @@ for item in shawarmas:
     print(f'- {item} {menu[item]} руб.')
 print(f'Итого: {price} руб.')
 
+print(f"Файл был сохранен по этому пути: {os.path.abspath('orders.txt')}")
 
 input()
