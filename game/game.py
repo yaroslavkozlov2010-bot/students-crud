@@ -1,5 +1,5 @@
 # Код от DeepSeek
-from random import *
+from random import choice, randint
 
 class Hero():
     def __init__(self, name, health, armor, power, new):
