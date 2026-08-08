@@ -17,8 +17,7 @@ def save_solution(eq, pretty_answers):
         file.write(f'Уравнение: {eq}\n')
         file.write(f'Ответ: {pretty_answers}\n')
         file.write(f'Время: {datetime.now().strftime("%Y-%m-%d %H:%M")}\n')
-        file.write('=' * 50 + '\n')
-        file.write('\n')
+        file.write('=' * 50 + '\n\n')
 
 
 def show_history():
@@ -38,7 +37,7 @@ while True:
     try:
 
         try:
-            numbers = input('Введи коэффециенты через пробел: ').split()
+            numbers = input('Введи 5 коэффециентов через пробел: ').split()
 
             if not numbers:
                 print('Ничего не было введено. Пожалуйста, введите числа или завершите работу программы')
