@@ -3,7 +3,6 @@ archive/
 DonationAlerts/
 game/
 jupyter pack/
-
 math/
 OOP/
 test/
@@ -17,7 +16,6 @@ test/
 complex math.py
 coordinator.py
 dict.py
-
 script.py
 timer.py
 vector.py
