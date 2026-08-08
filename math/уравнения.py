@@ -1,7 +1,3 @@
-#%% [markdown]
-## Это новая ячейка
-
-
 #%% [code]
 from sympy import *
 
