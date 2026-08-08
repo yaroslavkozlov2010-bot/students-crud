@@ -21,5 +21,9 @@ script.py
 timer.py
 vector.py
 .gitignore
+
+# TXT файлы
 answers.txt
 orders.txt
+donation.txt
+total.txt
