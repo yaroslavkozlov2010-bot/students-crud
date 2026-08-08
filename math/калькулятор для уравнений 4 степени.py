@@ -72,7 +72,8 @@ while True:
         print(f'Ответ: {pretty_answers}')
 
         save_solution(eq, pretty_answers)
-
+        print('История:')
+        show_history()
         input('Нажми Enter, чтобы выйти...')        
         break
 
@@ -83,5 +84,5 @@ while True:
         log_error(e)
         print(f'Неизвестная ошибка {e}')
 
-show_history()
+
 
