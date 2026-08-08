@@ -14,8 +14,7 @@ while add_name != '':
 names.sort()
 
 # Вывод списка людей и вывод количества тех, кто идет на сдачу экзамена
-result = ', '.join(names)
-print(f'Отсортерованный список: {result}. Подсчет: {len(names)}')
+print(f'Отсортерованный список: {', '.join(names)}. Подсчет: {len(names)}')
 
 # Проверка на ошибки
 while True:
@@ -35,8 +34,6 @@ while True:
 print('Подожди 3 секунды...')
 t.sleep(3)
 
-players = ', '.join(rnd.sample(names, k=player))
-
-print(f'Участники: {players}')
+print(f'Участники: {', '.join(rnd.sample(names, k=player))}')
 
 end = input()
