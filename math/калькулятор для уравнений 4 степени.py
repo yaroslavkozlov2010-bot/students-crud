@@ -74,15 +74,11 @@ while True:
         save_solution(eq, pretty_answers)
         print('История:')
         show_history()
-        input('Нажми Enter, чтобы выйти...')        
-        break
 
     except ValueError:
         print(f'Ошибка! Нужно 5 коэффециентов, а не {len(coefficient)}\nПопробуй снова\n')
 
     except Exception as e:
         log_error(e)
-        print(f'Неизвестная ошибка {e}')
-
-
+        print(f'Неизвестная ошибка {e}')       
 
