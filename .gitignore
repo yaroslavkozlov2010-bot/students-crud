@@ -21,6 +21,7 @@ script.py
 timer.py
 vector.py
 .gitignore
+random music.py
 
 # TXT файлы
 answers.txt
