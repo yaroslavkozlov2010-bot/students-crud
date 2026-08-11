@@ -21,6 +21,7 @@ script.py
 timer.py
 vector.py
 .gitignore
+passwords_generator.py
 random music.py
 
 # TXT файлы
