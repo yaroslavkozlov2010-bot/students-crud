@@ -19,6 +19,6 @@ while input('Чтобы начать работу, нажми Enter. Напиш�
         if numbers[number] % 2 == 0:
             numbers[number] **= 2
 
-    print(f'Список квадратов для четных чисел: {numbers}\n')
+    print(f'Список квадратов для четных чисел через цикл: {numbers}\n')
 
 print('\nПрограмма завершена')
