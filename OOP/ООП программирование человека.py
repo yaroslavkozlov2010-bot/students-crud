@@ -31,7 +31,7 @@ class Warrior(Human):
         print('Я воин, и я рожден, чтобы убивать и захватывать!')
 
 
-warrior_level = input('Введи уровень воина: ')
+warrior_level = int(input('Введи уровень воина: '))
 warrior = Warrior(human_name, human_age, warrior_level)
 
 if input(f'Разврешить воину {human_name} сказать свой уровень?\n>>> ') == 'да':
