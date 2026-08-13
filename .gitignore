@@ -22,7 +22,7 @@ timer.py
 vector.py
 .gitignore
 passwords_generator.py
-random music.py
+random_music.py
 
 # TXT файлы
 answers.txt
