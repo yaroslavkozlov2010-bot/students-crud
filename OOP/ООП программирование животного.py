@@ -20,4 +20,4 @@ print(f'Объект {animal.name} создан.')
 if input('Подать команду "Голос" (да/нет)?\n>>> ') == 'да':
     animal.make_voice()
 
-end = input('...')
+input('...')
