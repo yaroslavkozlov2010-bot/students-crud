@@ -33,7 +33,7 @@ def show_history():
 # ОСНОВА
 x = symbols('x')
 
-while True:
+while input('0 - звершить. Enter - начать') != '0':
     try:
 
         try:
@@ -74,7 +74,7 @@ while True:
         save_solution(eq, pretty_answers)
         print('История:')
 
-        if input('Показать историю (да/нет)?\n'):
+        if input('Показать историю (да/нет)?\n').lower().strip() == 'да':
             show_history()
 
     except ValueError:
@@ -83,4 +83,3 @@ while True:
     except Exception as e:
         log_error(e)
         print(f'Неизвестная ошибка {e}')       
-
