@@ -6,6 +6,7 @@ jupyter pack/
 math/
 OOP/
 test/
+music/
 
 # Прячем отдельные ФАЙЛЫ, которые лежат в корне, кроме кассы
 Задание 16 огэ инф.ру
@@ -22,7 +23,6 @@ timer.py
 vector.py
 .gitignore
 passwords_generator.py
-random_music.py
 
 # TXT файлы
 answers.txt
