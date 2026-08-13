@@ -72,14 +72,17 @@ while input('0 - звершить. Enter - начать') != '0':
         print(f'Ответ: {pretty_answers}')
 
         save_solution(eq, pretty_answers)
-        print('История:')
 
+        print('История:')
         if input('Показать историю (да/нет)?\n').lower().strip() == 'да':
             show_history()
+            input('Введите что-то для продолжения...')
 
     except ValueError:
         print(f'Ошибка! Нужно 5 коэффециентов, а не {len(coefficient)}\nПопробуй снова\n')
 
     except Exception as e:
         log_error(e)
-        print(f'Неизвестная ошибка {e}')       
+        print(f'Неизвестная ошибка: {e}')
+
+print('Программа завершена. Приходите еще!')
