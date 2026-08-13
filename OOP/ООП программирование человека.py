@@ -30,6 +30,7 @@ class Warrior(Human):
     def say_phrase(self):
         print('Я воин, и я рожден, чтобы убивать и захватывать!')
 
+
 warrior_level = input('Введи уровень воина: ')
 warrior = Warrior(human_name, human_age, warrior_level)
 
