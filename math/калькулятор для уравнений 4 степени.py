@@ -73,7 +73,9 @@ while True:
 
         save_solution(eq, pretty_answers)
         print('История:')
-        show_history()
+
+        if input('Показать историю (да/нет)?\n'):
+            show_history()
 
     except ValueError:
         print(f'Ошибка! Нужно 5 коэффециентов, а не {len(coefficient)}\nПопробуй снова\n')
