@@ -41,4 +41,4 @@ people = [human, warrior]
 for person in people:
     person.say_phrase()
 
-end = input()
+input()
