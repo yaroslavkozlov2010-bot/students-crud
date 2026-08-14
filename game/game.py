@@ -102,4 +102,4 @@ if into == 'да':
 
 print('Тут и сказочке конец.')
 
-end = input()
+input()
