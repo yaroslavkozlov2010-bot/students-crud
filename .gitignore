@@ -20,12 +20,13 @@ complex math.py
 coordinator.py
 dict.py
 script.py
+t.py
 testt.py
 timer_2.py
 timer.py
 vector.py
 .gitignore
-passwords_generator.py
+
 
 # TXT файлы
 answers.txt
