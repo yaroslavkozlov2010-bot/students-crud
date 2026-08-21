@@ -74,7 +74,7 @@ while input('0 - звершить. Enter - начать') != '0':
         save_solution(eq, pretty_answers)
 
         print('История:')
-        if input('Показать историю (да/нет)?\n').lower().strip() == 'да':
+        if input('Показать историю (y/n)?\n').lower().strip() == 'y':
             show_history()
             input('Введите что-то для продолжения...')
 
