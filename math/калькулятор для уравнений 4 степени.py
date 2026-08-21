@@ -12,7 +12,7 @@ def log_error(e):
 
 def save_solution(eq, pretty_answers):
     """Сохраняет решения в текстовый файл answers.txt"""
-    with open('answers.txt', 'a', encoding='utf-8') as file:
+    with open('math/answers.txt', 'a', encoding='utf-8') as file:
         file.write('=' * 50 + '\n')
         file.write(f'Уравнение: {eq}\n')
         file.write(f'Ответ: {pretty_answers}\n')
@@ -23,7 +23,7 @@ def save_solution(eq, pretty_answers):
 def show_history():
     """Показывает историю сохраненных решений"""
     try:
-        with open('answers.txt', 'r', encoding='utf-8') as file:
+        with open('math/answers.txt', 'r', encoding='utf-8') as file:
             content= file.read()
         print(content)
     except FileNotFoundError:
