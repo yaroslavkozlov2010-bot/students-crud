@@ -2,7 +2,7 @@ from datetime import datetime
 import os
 
 
-def save_order(menu, shawarmas, price):
+def save_order(menu: dict, shawarmas: str, price: int) -> None:
     """
     Функция должна сохранять заказы в текстовый файл orders.txt
 
