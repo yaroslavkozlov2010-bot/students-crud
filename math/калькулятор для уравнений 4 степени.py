@@ -2,15 +2,15 @@ from sympy import symbols, Eq, solve
 from datetime import datetime
 
 
-def log_error(e):
+def log_error(e: Exception) -> None:
     """Логирует ошибки"""
-    with open('error.txt', 'a', encoding='utf-8') as file:
+    with open('math/error.txt', 'a', encoding='utf-8') as file:
         file.write(f'Ошибка: {e}\n')
         file.write(f'Время: {datetime.now().strftime("%Y-%m-%d %H:%M:%S")}\n')
         file.write('-' * 50 + '\n')
 
 
-def save_solution(eq, pretty_answers):
+def save_solution(eq: Eq, pretty_answers: list) -> None:
     """Сохраняет решения в текстовый файл answers.txt"""
     with open('math/answers.txt', 'a', encoding='utf-8') as file:
         file.write('=' * 50 + '\n')
@@ -20,7 +20,7 @@ def save_solution(eq, pretty_answers):
         file.write('=' * 50 + '\n\n')
 
 
-def show_history():
+def show_history() -> None:
     """Показывает историю сохраненных решений"""
     try:
         with open('math/answers.txt', 'r', encoding='utf-8') as file:
@@ -37,13 +37,17 @@ while input('0 - звершить. Enter - начать') != '0':
     try:
 
         try:
-            numbers = input('Введи 5 коэффециентов через пробел: ').split()
+            numbers = input('Введи 5 коэффециентов через пробел: ').strip().split()
 
             if not numbers:
                 print('Ничего не было введено. Пожалуйста, введите числа или завершите работу программы')
                 continue
 
             coefficient = list(map(float, numbers))
+
+            if len(coefficient) != 5:
+                print(f'Ошибка! Нужно 5 коэффециентов, а не {len(coefficient)}\nПопробуй снова\n')
+                continue
 
             equal = input('чему равно это уравнение: ')
 
@@ -70,16 +74,12 @@ while input('0 - звершить. Enter - начать') != '0':
             pretty_answers.append(pretty)
         
         print(f'Ответ: {pretty_answers}')
-
         save_solution(eq, pretty_answers)
 
-        print('История:')
         if input('Показать историю (y/n)?\n').lower().strip() == 'y':
+            print('История:')
             show_history()
             input('Введите что-то для продолжения...')
-
-    except ValueError:
-        print(f'Ошибка! Нужно 5 коэффециентов, а не {len(coefficient)}\nПопробуй снова\n')
 
     except Exception as e:
         log_error(e)
