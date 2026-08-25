@@ -69,9 +69,7 @@ while input('0 - звершить. Enter - начать') != '0':
 
         pretty_answers = []
 
-        for answer in answers:
-            pretty = answer.evalf(4)
-            pretty_answers.append(pretty)
+        pretty_answers = [answer.evalf(4) for answer in answers]
         
         print(f'Ответ: {pretty_answers}')
         save_solution(eq, pretty_answers)
