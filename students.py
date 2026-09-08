@@ -19,6 +19,12 @@ def add_student() -> None:
             students.append(new_student)
 
 
+def delete_student():
+    name_student = input('Введи имя студена (0 - завершить): ').lower()
+    if name_student != '0':
+        students.remove(name_student)
+
+
 def show_students() -> None:
     print('Список студентов колледжа:')
     for i, student in enumerate(students, 1):
@@ -27,7 +33,11 @@ def show_students() -> None:
 
 def main():
     while True:
-        action = input('Выбери число:\n1-Добавить студента в список\n2-Показать список студентов\n3-Выход\n')
+        print('1 - Добавить студента в список')
+        print('2 - Показать список студентов')
+        print('3 - Удалить студента из списка')
+        print('0 - Выход')
+        action = input('Выбери число: ')
 
         match action:
             case '1':
@@ -35,6 +45,8 @@ def main():
             case '2' if students: # Показывает список, если список students не пустой
                 show_students()
             case '3':
+                delete_student()
+            case '0':
                 break
             case _:
                 print('Ошибка: не та команда либо нет списка.')
