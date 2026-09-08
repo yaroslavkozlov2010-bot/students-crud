@@ -16,10 +16,10 @@ def add_student() -> None:
         new_student = input('Введи ФИО студента: ').strip()
 
         if new_student in students:
-            print(f'Студент <{new_student}> уже есть в списке')
+            print(f'Студент «{new_student}» уже есть в списке')
         else:
             students.append(new_student)
-            print(f'Студент <{new_student}> добавлен')
+            print(f'Студент «{new_student}» добавлен')
 
 
 def delete_student() -> None:
@@ -29,9 +29,9 @@ def delete_student() -> None:
 
     if name_student in students:
         students.remove(name_student)
-        print(f'Студент <{name_student}> удален из списка.')
+        print(f'Студент «{name_student}» удален из списка.')
     else:
-        print(f'Имя <{name_student}> не найдено.')
+        print(f'Имя «{name_student}» не найдено.')
 
 
 def show_students() -> None:
