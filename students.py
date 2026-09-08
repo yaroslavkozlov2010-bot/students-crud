@@ -26,6 +26,7 @@ def delete_student() -> None:
     name_student = input('Введи имя студена (0 - завершить): ').strip()
     if name_student == '0':
         print('Удаление отменено.')
+        return
 
     if name_student in students:
         students.remove(name_student)
