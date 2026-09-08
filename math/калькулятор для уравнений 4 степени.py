@@ -2,10 +2,10 @@ from sympy import symbols, Eq, solve
 from datetime import datetime
 
 
-def log_error(e: Exception) -> None:
+def log_error(error: Exception) -> None:
     """Логирует ошибки"""
     with open('math/error.txt', 'a', encoding='utf-8') as file:
-        file.write(f'Ошибка: {e}\n')
+        file.write(f'Ошибка: {error}\n')
         file.write(f'Время: {datetime.now().strftime("%Y-%m-%d %H:%M:%S")}\n')
         file.write('-' * 50 + '\n')
 
@@ -77,8 +77,8 @@ while input('0 - звершить. Enter - начать') != '0':
             show_history()
             input('Введите что-то для продолжения...')
 
-    except Exception as e:
-        log_error(e)
-        print(f'Неизвестная ошибка: {e}')
+    except Exception as error:
+        log_error(error)
+        print(f'Неизвестная ошибка: {error}')
 
 print('Программа завершена. Приходите еще!')
