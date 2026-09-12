@@ -11,7 +11,7 @@ def save_student(students: list) -> None:
     """Сохраняет список в текстовый файл students.txt"""
     with open('students.txt', 'w', encoding='utf-8') as f:
         for student in students:
-            f.write(f'Студент: {student}' + '\n')
+            f.write('student' + '\n')
 
 # Загрузка списка студентовм из файла students.txt
 def load_students() -> list:
