@@ -2,7 +2,7 @@ students = []
 
 
 def safe_int(prompt: str) -> int:
-    """Проверяет, чтобы было введено целое число (int)"""
+    """Проверяет, чтобы было введено целое число (int)."""
     while True:
         try:
             return int(input(prompt))
@@ -11,7 +11,7 @@ def safe_int(prompt: str) -> int:
 
 
 def add_student(students: list) -> None:
-    """Добавляет нового студента в список"""
+    """Добавляет нового студента в список."""
     n = safe_int('\nСколько студентов добавить в список: ')
 
     for _ in range(n):
@@ -29,7 +29,7 @@ def add_student(students: list) -> None:
 
 
 def delete_student(students: list) -> None:
-    """Удаляет студентов из списка"""
+    """Удаляет студента из списка по имени."""
     name_student = input('\nВведи имя студента (0 - завершить): ').strip()
     if name_student == '0':
         print('\nУдаление отменено.\n')
@@ -44,7 +44,7 @@ def delete_student(students: list) -> None:
 
 
 def show_students(students: list) -> None:
-    """Показывает список студентов"""
+    """Показывает список студентов."""
     print('\nСписок студентов колледжа:')
     for i, student in enumerate(students, 1):
         print(f'{i}. {student}')
