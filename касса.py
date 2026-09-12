@@ -62,7 +62,7 @@ while input('Введи 0, чтобы закончить. Чтобы начат�
     if add_pork == 'да':
         price += 10  # прибавляет 10 рублей, если покупатель выбрал свинину
         
-    save_order(menu, shawarmas, price)
+save_order(menu, shawarmas, price)
 
 # Финальный чек
 print('\n--- Ваш заказ ---')
