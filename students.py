@@ -6,14 +6,14 @@ def safe_int(prompt: str) -> int:
         except ValueError:
             print('Введи целое число.')
 
-# Сохранение списка студентов в файл students.txt
-def save_student(students: list) -> None:
+
+def save_students(students: list) -> None:
     """Сохраняет список в текстовый файл students.txt"""
     with open('students.txt', 'w', encoding='utf-8') as f:
         for student in students:
             f.write(student + '\n')
 
-# Загрузка списка студентовм из файла students.txt
+
 def load_students() -> list:
     """Загружает список студентов из файла students.txt"""
     try:
@@ -84,7 +84,7 @@ def main():
             case '3':
                 delete_student(students)
             case '0':
-                save_student(students)
+                save_students(students)
                 break
             case _:
                 print('Неизвестная команда.')
