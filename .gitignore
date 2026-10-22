@@ -1,3 +1,7 @@
+# Кеш Python
+__pycache__/
+.pytest_cache
+
 # Прячем ПАПКИ целиком (со всем содержимым)
 archive/
 DonationAlerts/
@@ -33,15 +37,18 @@ timer.py
 todo.py
 vector.py
 virus.py
-.gitignore
 
+# скомпилированные файлы
+*.exe
+*.o
+
+# Виртуалка
+venv/
+.venv/
 
 # TXT файлы
-answers.txt
-orders.txt
-donation.txt
-total.txt
-music.txt
-musics_link.txt
-password.txt
-error.txt
+*.txt
+
+# Игнорируем системный мусор Windows
+Thumbs.db
+desktop.ini
