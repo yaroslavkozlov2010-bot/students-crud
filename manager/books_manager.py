@@ -1,6 +1,5 @@
 import sqlite3
 
-
 def add_book(title, author, year):
     conn = sqlite3.connect('books.db')
     cursor = conn.cursor()
@@ -17,6 +16,7 @@ def add_book(title, author, year):
 # Подключаемся к базе
 conn = sqlite3.connect('books.db')
 cursor = conn.cursor()
+
 
 def show_all_books():
     conn = sqlite3.connect('books.db')
@@ -53,6 +53,7 @@ def find_books_by_author(author):
     for book in books:
         print(f'{book[0]}. {book[1]} ({book[3]})')
 
+
 def delete_book(book_id):
     conn = sqlite3.connect('books.db')
     cursor = conn.cursor()
@@ -66,6 +67,7 @@ def delete_book(book_id):
 
     conn.commit()
     conn.close()
+
 
 def main():
     while True:
