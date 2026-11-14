@@ -4,10 +4,12 @@ __pycache__/
 
 # Прячем ПАПКИ целиком (со всем содержимым)
 archive/
+Combinatorics/
 DonationAlerts/
+EquationSolver/
+MathExamples/
 game/
 jupyter pack/
-math/
 OOP/
 test/
 music/
