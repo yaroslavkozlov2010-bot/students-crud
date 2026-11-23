@@ -1,5 +1,5 @@
 text = '''Dear Ben,
-Thanks foe your email. I was glad to hear from you again. In your message you asked me some questions.
+Thanks for your email. I was glad to hear from you again. In your message you asked me some questions.
 
 As for your first question, cats and dogs are the most popular pets among teenagers in Russia because they are cute.
 
@@ -28,3 +28,4 @@ print(f"Количество слов в письме: {len(word)}")
 
 print(f'Количество символов в письме: {len(list_word)}')
 print(f'Количество символов в письме (Без пробелов): {len(text.replace(" ", ""))}')
+print(f'Количество символов в письме (Без пробелов и переносов): {len(text.replace(" ", "").replace("\n", ""))}')
