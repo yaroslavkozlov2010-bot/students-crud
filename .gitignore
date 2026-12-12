@@ -54,7 +54,7 @@ venv/
 *.txt
 
 # Файлы с аднными
-.csv
+*.csv
 
 # Игнорируем системный мусор Windows
 Thumbs.db
