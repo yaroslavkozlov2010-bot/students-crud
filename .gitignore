@@ -53,6 +53,9 @@ venv/
 # TXT файлы
 *.txt
 
+# Файлы с аднными
+.csv
+
 # Игнорируем системный мусор Windows
 Thumbs.db
 desktop.ini
