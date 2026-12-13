@@ -8,14 +8,14 @@ def safe_int(prompt: str) -> int:
 
 
 def save_students(students: list) -> None:
-    """Сохраняет список в текстовый файл students.txt"""
+    """Save the list to txt file students.txt"""
     with open('students.txt', 'w', encoding='utf-8') as f:
         for student in students:
             f.write(student + '\n')
 
 
 def load_students() -> list:
-    """Загружает список студентов из файла students.txt"""
+    """load the list from students.txt"""
     try:
         with open('students.txt', 'r', encoding='utf-8') as f:
             return [line.strip() for line in f if line.strip()]
@@ -24,7 +24,7 @@ def load_students() -> list:
 
 
 def add_student(students: list) -> None:
-    """Добавляет нового студента в список."""
+    """Add a new student."""
     n = safe_int('\nСколько студентов добавить в список: ')
 
     for _ in range(n):
@@ -42,7 +42,7 @@ def add_student(students: list) -> None:
 
 
 def delete_student(students: list) -> None:
-    """Удаляет студента из списка по имени."""
+    """Delete a student by name."""
     name_student = input('\nВведи имя студента (0 - завершить): ').strip()
     if name_student == '0':
         print('\nУдаление отменено.\n')
@@ -57,7 +57,7 @@ def delete_student(students: list) -> None:
 
 
 def show_students(students: list) -> None:
-    """Показывает список студентов."""
+    """Show the list students."""
     print('\nСписок студентов колледжа:')
     for i, student in enumerate(students, 1):
         print(f'{i}. {student}')
@@ -72,7 +72,7 @@ def main():
         print('2 - Показать список студентов.')
         print('3 - Удалить студента из списка.')
         print('0 - Выход.')
-        action = input('Выбери число: ')
+        action = safe_int('Выбери число: ')
 
         match action:
             case '1':
