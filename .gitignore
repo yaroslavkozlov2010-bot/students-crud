@@ -59,3 +59,10 @@ venv/
 # Игнорируем системный мусор Windows
 Thumbs.db
 desktop.ini
+
+__pycache__/
+*.py[cod]
+*.so
+build/
+dist/
+*.egg-info/
