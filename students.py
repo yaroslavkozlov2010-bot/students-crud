@@ -1,3 +1,7 @@
+from colorama import init, Fore
+
+init(autoreset=True)
+
 def safe_int(prompt: str) -> int:
     """Проверяет, чтобы было введено целое число (int)."""
     while True:
@@ -30,7 +34,7 @@ def add_student(students: list) -> None:
     for _ in range(n):
         new_student = input('Введи ФИО студента (Enter - завершить работу): ').strip()
 
-        if new_student == '':
+        if not new_student:
             return
         
         if new_student in students:
@@ -72,22 +76,24 @@ def main():
         print('2 - Показать список студентов.')
         print('3 - Удалить студента из списка.')
         print('0 - Выход.')
-        action = safe_int('Выбери число: ')
+        action = safe_int('Выбери функцию: ')
 
         match action:
-            case '1':
+            case 1:
                 add_student(students)
-            case '2' | '3' if not students:
-                print('\nОшибка: нет списка.\n')
-            case '2':
-                show_students(students)
-            case '3':
+                save_students(students)
+            case 2 | 3 if not students:
+                print(Fore.RED + '\nОшибка: нет списка.\n')
+            case 2:
+                show_students(students) 
+            case 3:
                 delete_student(students)
-            case '0':
+                save_students(students)
+            case 0:
                 save_students(students)
                 break
             case _:
-                print('Неизвестная команда.')
+                print(Fore.RED + '\nНеизвестная команда.\n')
 
 if __name__ == '__main__':
     main()
